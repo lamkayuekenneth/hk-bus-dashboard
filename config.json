@@ -795,6 +795,49 @@
       ]
     },
     {
+      "id": "g-mxqro1c4w82x",
+      "title": "鰂魚涌: 寶峰園 (往 CRC)",
+      "region": "鰂魚涌",
+      "routes": [
+        {
+          "route": "81",
+          "co": "ctb",
+          "stopId": "001271",
+          "stopName": "寶峰園, 英皇道",
+          "stopNameEn": "Bo Fung Gardens, King's Road",
+          "dir": "O",
+          "dest": "勵德邨",
+          "serviceType": 1,
+          "lat": 22.284594642091,
+          "lon": 114.21416959053
+        },
+        {
+          "route": "2",
+          "co": "ctb",
+          "stopId": "001271",
+          "stopName": "寶峰園, 英皇道",
+          "stopNameEn": "Bo Fung Gardens, King's Road",
+          "dir": "O",
+          "dest": "中環 (港澳碼頭)",
+          "serviceType": 1,
+          "lat": 22.284594642091,
+          "lon": 114.21416959053
+        },
+        {
+          "route": "2A",
+          "co": "ctb",
+          "stopId": "001271",
+          "stopName": "寶峰園, 英皇道",
+          "stopNameEn": "Bo Fung Gardens, King's Road",
+          "dir": "O",
+          "dest": "會展站",
+          "serviceType": 1,
+          "lat": 22.284594642091,
+          "lon": 114.21416959053
+        }
+      ]
+    },
+    {
       "id": "g-mv2cefsm48yt",
       "title": "鰂魚涌: 寶峰園 (往北角)",
       "region": "鰂魚涌",
@@ -1605,49 +1648,6 @@
           "serviceType": 1,
           "lat": 22.307988842091,
           "lon": 114.26243839053
-        }
-      ]
-    },
-    {
-      "id": "g-mxqro1c4w82x",
-      "title": "鰂魚涌: 寶峰園 (往 CRC)",
-      "region": "鰂魚涌",
-      "routes": [
-        {
-          "route": "81",
-          "co": "ctb",
-          "stopId": "001271",
-          "stopName": "寶峰園, 英皇道",
-          "stopNameEn": "Bo Fung Gardens, King's Road",
-          "dir": "O",
-          "dest": "勵德邨",
-          "serviceType": 1,
-          "lat": 22.284594642091,
-          "lon": 114.21416959053
-        },
-        {
-          "route": "2",
-          "co": "ctb",
-          "stopId": "001271",
-          "stopName": "寶峰園, 英皇道",
-          "stopNameEn": "Bo Fung Gardens, King's Road",
-          "dir": "O",
-          "dest": "中環 (港澳碼頭)",
-          "serviceType": 1,
-          "lat": 22.284594642091,
-          "lon": 114.21416959053
-        },
-        {
-          "route": "2A",
-          "co": "ctb",
-          "stopId": "001271",
-          "stopName": "寶峰園, 英皇道",
-          "stopNameEn": "Bo Fung Gardens, King's Road",
-          "dir": "O",
-          "dest": "會展站",
-          "serviceType": 1,
-          "lat": 22.284594642091,
-          "lon": 114.21416959053
         }
       ]
     }
