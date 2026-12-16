@@ -1596,15 +1596,23 @@
           "route": "694",
           "co": "ctb",
           "stopId": "001826",
+          "stopIdCtb": "",
           "stopName": "將軍澳廣場, 寶邑路",
           "stopNameEn": "Tseung Kwan O Plaza, Po Yap Road",
           "dir": "I",
+          "dirCtb": null,
           "dest": "小西灣邨",
           "serviceType": 1,
           "lat": 22.307988842091,
           "lon": 114.26243839053
         }
       ]
+    },
+    {
+      "id": "g-mxqro1c4w82x",
+      "title": "鰂魚涌: 往 CRC",
+      "region": "鰂魚涌",
+      "routes": []
     }
   ]
 }
